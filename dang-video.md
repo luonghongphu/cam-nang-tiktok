@@ -59,6 +59,75 @@ Khi đăng video giới thiệu bánh của chính mình, ở màn hình đăng 
 | Hậu trường | Đơn dồn mùa cưới, đóng gói giao tỉnh |
 | Trả lời bình luận bằng video | Bấm vào bình luận, chọn trả lời bằng video, video mới sẽ gắn kèm bình luận đó |
 
+## Lịch đăng 30 ngày mùa cưới
+
+[KINH NGHIỆM] Mỗi ngày 1 video, chia theo tuần. TikTok không có quy định số video mỗi ngày, quan trọng là đều đặn.
+
+| Tuần | Chủ đề chính | Ví dụ 7 video |
+|---|---|---|
+| 1 | Giới thiệu mẫu | 3 video khoe mẫu bán chạy, 1 video so sánh đỏ và pastel, 1 video quy trình, 1 video giải đáp "đặt trước bao lâu", 1 video khách thật |
+| 2 | Lòng tin | Xưởng làm bánh sạch sẽ, nguyên liệu, đóng gói chống vỡ, giấy tờ an toàn thực phẩm (nếu có), 2 video khách nhận bánh, 1 video trả lời bình luận |
+| 3 | Giải đáp, tư vấn | Cần bao nhiêu bánh cho 20, 30, 50 mâm; chọn màu theo phông cưới; ngân sách quà cưới; ship tỉnh mất bao lâu; 2 video trả lời bình luận bằng video |
+| 4 | Chốt đơn cuối mùa | Lịch nhận đơn còn trống, combo theo số lượng, hậu trường đơn dồn, 2 video khách thật, 1 video cảm ơn khách |
+
+**Mỗi tuần nên có ít nhất:** 1 video khách thật, 1 video trả lời bình luận, 1 video hậu trường.
+
+## 20 câu mở đầu mẫu (3 giây đầu)
+
+Chữ to trên màn hình hoặc nói ngay giây đầu:
+
+1. "Đám cưới 30 mâm cần bao nhiêu bánh hỷ?"
+2. "Cô dâu tháng 12 đặt bánh hỷ chưa?"
+3. "Mẫu bánh hỷ được đặt nhiều nhất tuần này"
+4. "Đỏ truyền thống hay pastel nhẹ nhàng, bạn chọn mẫu nào?"
+5. "Đừng đặt bánh hỷ trước khi xem video này"
+6. "3 lỗi khi đặt quà cưới khiến cô dâu tiếc"
+7. "Một mẻ bánh hỷ được làm như thế nào?"
+8. "Bánh hỷ ship ra tỉnh có bị vỡ không?"
+9. "Hộp bánh in tên cô dâu chú rể trông thế nào?"
+10. "Khách vừa gửi ảnh bánh trong ngày cưới"
+11. "Nên đặt bánh hỷ trước ngày cưới bao lâu?"
+12. "Ngân sách quà cưới cho 300 khách"
+13. "Mở hộp bánh hỷ cùng shop"
+14. "Đơn hôm nay: 500 hộp cho đám cưới ở [tỉnh]"
+15. "Bánh hỷ để được mấy ngày?" (chỉ nói đúng hạn dùng thật)
+16. "Phông cưới màu xanh thì chọn bánh màu gì?"
+17. "Trả lời bạn [tên]: bánh có in tên được không?"
+18. "Hậu trường xưởng bánh mùa cưới"
+19. "Quà cưới nhỏ xinh mà khách mời mang về"
+20. "Bạn sẽ chọn mẫu số 1, 2 hay 3?"
+
+## Chữ nên tránh trong video và caption
+
+| Nhóm | Ví dụ | Thay bằng |
+|---|---|---|
+| Kéo khách ra ngoài | "ib zalo", "kết bạn zalo", số điện thoại, "check inbox" | "Nhắn tin cho shop" |
+| Phóng đại | "rẻ nhất", "ngon nhất", "số 1", "100%" | Nói cụ thể: "làm mới theo đơn", "hộp in tên" |
+| Sức khoẻ | "tốt cho sức khoẻ", "không béo", "bổ dưỡng" | Chỉ nói thành phần thật |
+| Hối thúc giả | "chỉ còn 5 suất" khi không đúng | Nói lịch nhận đơn thật |
+| Mồi tương tác | "thả tim để nhận quà", "follow để được giảm giá" | "Bạn chọn mẫu nào? Bình luận cho shop nhé" |
+| Nói xấu | "bánh bên kia toàn đồ cũ" | Chỉ nói về bánh của mình |
+
+[KINH NGHIỆM] Nhiều người viết lách kiểu "z@lo", "dalo", "0 ba bảy" để né. TikTok không công bố có bắt được hay không, nhưng chính sách TikTok Shop cấm **hành vi** kéo khách ra ngoài chứ không chỉ cấm chữ, nên viết lách vẫn là vi phạm nếu kênh có Shop.
+
+## Đọc thống kê video
+
+Xem trong app: **Hồ sơ, menu, Công cụ dành cho nhà sáng tạo (hoặc Business Suite), Phân tích**. Bấm vào từng video để xem chi tiết.
+
+| Chỉ số | Nghĩa | Video tốt thường thế nào |
+|---|---|---|
+| Thời gian xem trung bình | Mỗi người xem bao lâu | Càng gần độ dài video càng tốt |
+| Tỉ lệ xem hết | Bao nhiêu % người xem tới cuối | Tín hiệu mạnh nhất để TikTok đẩy tiếp |
+| Nguồn lượt xem | Dành cho bạn, Đang theo dõi, Hồ sơ, Tìm kiếm, Âm thanh | Phần lớn từ **Dành cho bạn**: video đang được đề xuất |
+| Người theo dõi mới | Bao nhiêu người follow nhờ video này | Video khoe mẫu và khách thật thường kéo follow |
+| Khu vực người xem | Tỉnh, thành của người xem | Đúng khu vực ship được là tốt |
+
+**Dấu hiệu video bị hạn chế:**
+- Lượt xem dừng ở vài chục đến vài trăm và gần như **0% từ Dành cho bạn**.
+- Có thông báo trong Hộp thư, hoặc trong chi tiết video ghi **không đủ điều kiện xuất hiện trên Dành cho bạn**. Bật Phân tích mới xem được thông tin này.
+
+[KINH NGHIỆM] Video ít xem chưa chắc bị phạt. Phần lớn là do 3 giây đầu chưa giữ người xem. Kiểm tra Hộp thư trước, không có thông báo thì làm video mới với cách mở đầu khác.
+
 ## Nhạc
 
 - [CẤM] Tài khoản doanh nghiệp, video quảng cáo: chỉ dùng **thư viện nhạc thương mại**. Dùng nhạc ngoài có thể bị gỡ hoặc bị đòi phí bản quyền.

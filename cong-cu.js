@@ -22,6 +22,18 @@ const MAU_TIN = [
    text:"Dạ shop nhắn lại để anh/chị không bỏ lỡ: mùa cưới đơn khá dày, nếu anh/chị đã chốt ngày thì báo shop sớm để giữ lịch làm bánh nhé. Chúc anh/chị chuẩn bị đám cưới thật suôn sẻ ạ."},
   {nhom:"Chăm sóc", ten:"Cảm ơn sau khi nhận bánh",
    text:"Dạ shop cảm ơn anh/chị đã tin tưởng. Chúc hai anh chị trăm năm hạnh phúc! Nếu tiện, anh/chị gửi shop một tấm ảnh bánh trong ngày cưới, shop rất vui được lưu lại kỷ niệm này ạ."},
+  {nhom:"Tình huống khó", ten:"Khách so giá với shop khác",
+   text:"Dạ shop cảm ơn anh/chị đã tham khảo kỹ ạ. Bánh bên shop làm mới theo từng đơn, hộp in tên cô dâu chú rể và giao đúng ngày cưới. Nếu anh/chị muốn tiết kiệm hơn, shop gợi ý mẫu [điền tên mẫu] giá [điền giá] ạ."},
+  {nhom:"Tình huống khó", ten:"Bánh bị vỡ, móp khi giao",
+   text:"Dạ shop rất xin lỗi anh/chị vì sự cố này. Anh/chị gửi giúp shop ảnh hộp bánh bị vỡ, shop sẽ [gửi bù / hoàn tiền phần bị vỡ] ngay trong hôm nay để không ảnh hưởng ngày vui của mình ạ."},
+  {nhom:"Tình huống khó", ten:"Khách chê bánh",
+   text:"Dạ shop cảm ơn anh/chị đã góp ý thật lòng. Anh/chị cho shop biết cụ thể chưa hài lòng ở điểm nào (vị, độ mềm, hộp) để shop báo xưởng cải thiện và hỗ trợ mình ạ."},
+  {nhom:"Tình huống khó", ten:"Khách muốn huỷ đơn sát ngày",
+   text:"Dạ shop rất tiếc ạ. Theo thoả thuận khi đặt, đơn huỷ sau ngày [điền ngày] thì tiền cọc dùng để bù nguyên liệu đã làm. Shop có thể giữ bánh cho anh/chị dùng vào dịp khác, anh/chị xem giúp shop nhé."},
+  {nhom:"Tình huống khó", ten:"Khách đòi giao gấp",
+   text:"Dạ shop kiểm tra lịch xưởng và báo lại anh/chị trong [điền số phút] phút ạ. Shop chỉ nhận khi chắc chắn giao kịp để không ảnh hưởng ngày vui của mình."},
+  {nhom:"Chốt đơn", ten:"Đề nghị đặt cọc",
+   text:"Dạ để giữ lịch làm bánh cho ngày [điền ngày], anh/chị đặt cọc giúp shop [điền số tiền hoặc %]. Shop gửi lại xác nhận đơn ngay sau khi nhận cọc ạ."},
 ];
 TOOLS.mautin = el => {
   const nhoms = ["Tất cả", ...new Set(MAU_TIN.map(m=>m.nhom))];
@@ -72,6 +84,14 @@ const LUAT = [
    muc:{video:"no",bio:"no",live:"no",dm:"warn",shopchat:"no",comment:"warn"}},
   {id:"moi", ten:"Mồi tương tác (xin tim, follow để nhận...)", re:/(follow chéo|tương tác chéo|thả tim để|like để|follow để|share để|chia sẻ để|tim để nhận|bình luận để nhận|cmt để nhận)/gi,
    muc:{video:"warn",bio:"warn",live:"warn",dm:"warn",shopchat:"warn",comment:"warn"}},
+  {id:"ib", ten:"Rủ nhắn riêng, chuyển khoản riêng", re:/(\bib\b|inbox riêng|check inbox|kết bạn|add friend|chuyển khoản riêng|ck riêng|liên hệ riêng)/gi,
+   muc:{video:"warn",bio:"warn",live:"warn",dm:"ok",shopchat:"no",comment:"warn"}},
+  {id:"gap", ten:"Hối thúc (kiểm tra có đúng sự thật không)", re:/(chỉ còn \d+|sắp hết|hết hôm nay|duy nhất hôm nay|cuối cùng|giảm sốc|xả kho)/gi,
+   muc:{video:"warn",bio:"warn",live:"warn",dm:"warn",shopchat:"warn",comment:"warn"}},
+  {id:"qua", ten:"Xin quà LIVE", re:/(tặng quà|thả quà|bắn quà|xin quà|donate)/gi,
+   muc:{video:"warn",bio:"warn",live:"warn",dm:"warn",shopchat:"warn",comment:"warn"}},
+  {id:"chexau", ten:"Nói xấu shop khác", re:/(bên kia|shop khác|chỗ khác).{0,25}(dởm|kém|đểu|lừa|đồ cũ|bẩn|tệ)/gi,
+   muc:{video:"warn",bio:"warn",live:"warn",dm:"warn",shopchat:"warn",comment:"warn"}},
   {id:"review", ten:"Đổi quà lấy đánh giá", re:/(đánh giá 5 sao|review 5 sao|5 sao (tặng|được|nhận)|đánh giá tốt (tặng|nhận))/gi,
    muc:{video:"warn",bio:"warn",live:"warn",dm:"warn",shopchat:"no",comment:"warn"}},
 ];
@@ -83,6 +103,10 @@ const LYDO = {
   phongdai:{warn:"Chính sách quảng cáo cấm hứa hẹn quá đà. Đăng thường thì không phạt ngay, nhưng nên nói cụ thể (làm mới theo đơn, hộp in tên) thay vì tự nhận nhất."},
   suckhoe:{no:"Bánh không phải thuốc. Nói công dụng sức khoẻ dễ bị coi là gây hiểu lầm, quảng cáo sẽ bị từ chối.",warn:"Tránh nói công dụng sức khoẻ khi chưa có giấy tờ chứng minh."},
   moi:{warn:"Nguyên tắc cộng đồng: nội dung dụ người khác thả tim, follow để tăng số không được đưa lên trang Dành cho bạn. Không bị phạt nhưng mất lượt xem."},
+  ib:{warn:"Rủ khách nhắn riêng hay chuyển khoản riêng ở nơi công khai là dấu hiệu kéo khách ra ngoài. Kênh có Shop thì bị cấm trong chat người mua.",no:"Chat TikTok Shop cấm kéo khách giao dịch bên ngoài.",ok:"Trong tin nhắn riêng thường: chưa thấy điều cấm."},
+  gap:{warn:"Luật bảo vệ người tiêu dùng và chính sách TikTok cấm thông tin sai sự thật. Chỉ nói khi đúng là sắp hết."},
+  qua:{warn:"Nội dung dụ người xem tặng quà không được đề xuất; xin quà để đổi khuyến mãi dễ bị coi là thao túng."},
+  chexau:{warn:"Nói xấu đối thủ dễ bị báo cáo, và luật quảng cáo cấm so sánh hạ thấp sản phẩm khác."},
   review:{no:"Chính sách chat TikTok Shop cấm xin đánh giá tốt hoặc tặng quà đổi đánh giá.",warn:"Nếu có TikTok Shop thì việc này bị cấm, kênh thường cũng không nên."},
 };
 ["zalo","mxh","link","qr"].forEach(k=>LYDO[k]=LYDO.sdt);
@@ -229,4 +253,22 @@ TOOLS.bot = el => {
     if(hit)add("bot",hit.a);else add("note","Không khớp từ khoá nào. Tin này chờ người trả lời.")};
   el.querySelector(".send").onclick=send; say.onkeydown=e=>{if(e.key==="Enter")send()};
   el.querySelector(".reset").onclick=reset; reset();
+};
+
+/* ===== 5. Máy tính chi phí quảng cáo ===== */
+TOOLS.chiphi = el => {
+  const f=(c,l,v)=>`<div><label>${l}</label><input class="${c}" type="number" min="0" value="${v}"></div>`;
+  el.innerHTML=`<div class="row">${f("ns","Tiền quảng cáo đã chi (đồng)",300000)}${f("tn","Số tin nhắn nhận được",30)}</div>
+    <div class="row">${f("don","Số đơn chốt được",4)}${f("cai","Số bánh trung bình mỗi đơn",200)}</div>
+    <div class="row">${f("lai","Tiền lãi mỗi cái bánh (đồng)",1500)}<div></div></div>
+    <div class="out"></div><p class="small">Nhập số thật sau 3 đến 5 ngày chạy. Lãi mỗi cái là phần còn lại sau khi trừ nguyên liệu, hộp, công, ship.</p>`;
+  const out=el.querySelector(".out"), v=c=>+el.querySelector("."+c).value||0, vnd=n=>Math.round(n).toLocaleString("vi-VN")+" đ";
+  const run=()=>{const ns=v("ns"),tn=v("tn"),don=v("don"),cai=v("cai"),lai=v("lai");
+    const laiDon=cai*lai, conLai=don*laiDon-ns;
+    let h=`<div class="card"><b>Chi phí cho 1 tin nhắn:</b> ${tn?vnd(ns/tn):"chưa có"}<br><b>Tỉ lệ chốt:</b> ${tn?Math.round(don/tn*100)+"%":"chưa có"} (cứ 100 tin chốt được bao nhiêu đơn)<br><b>Chi phí cho 1 đơn:</b> ${don?vnd(ns/don):"chưa có"}<br><b>Lãi mỗi đơn (chưa trừ quảng cáo):</b> ${vnd(laiDon)}<br><b>Còn lại sau khi trừ quảng cáo:</b> ${vnd(conLai)}</div>`;
+    if(don&&ns/don>laiDon) h+='<div class="hit">Đang lỗ: chi phí mỗi đơn cao hơn lãi mỗi đơn. Thử đổi video, thu hẹp khu vực, hoặc trả lời tin nhanh hơn để tăng tỉ lệ chốt.</div>';
+    else if(don) h+='<div class="hit ok">Đang có lãi. Có thể tăng ngân sách từ từ, mỗi lần khoảng 20 đến 30%, và theo dõi chi phí mỗi đơn.</div>';
+    if(tn&&don/tn<0.1) h+='<div class="hit warn">Tỉ lệ chốt dưới 10%: vấn đề thường nằm ở khâu trả lời tin (chậm, chưa báo giá rõ), không phải ở quảng cáo.</div>';
+    out.innerHTML=h};
+  el.querySelectorAll("input").forEach(i=>i.oninput=run);run();
 };

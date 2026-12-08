@@ -1,6 +1,6 @@
 # Công cụ dùng thử
 
-Bốn công cụ chạy ngay trên trang, không gửi dữ liệu đi đâu. Dùng trên điện thoại cũng được.
+Năm công cụ chạy ngay trên trang, không gửi dữ liệu đi đâu. Dùng trên điện thoại cũng được.
 
 ## 1. Mẫu tin nhắn bấm là chép
 
@@ -27,3 +27,9 @@ Chọn loại video, điền tên mẫu và điểm nổi bật, máy đưa 3 ph
 > Nếu kênh có TikTok Shop: bỏ từ khoá "zalo" hoặc đổi câu trả lời thành "Anh/chị nhắn tin cho shop ngay tại đây để được tư vấn" để tránh vi phạm chính sách chuyển hướng.
 
 ::tool:bot::
+
+## 5. Máy tính chi phí quảng cáo cho mỗi đơn
+
+Sau vài ngày chạy quảng cáo, nhập số thật để biết đang lãi hay lỗ, và vấn đề nằm ở quảng cáo hay ở khâu trả lời tin.
+
+::tool:chiphi::

@@ -67,6 +67,55 @@ TikTok có sẵn công cụ trả lời tự động cho tài khoản doanh nghi
 - **Có TikTok Shop:** Seller Center cho thêm **tài khoản nhân viên chăm sóc khách hàng**, mỗi người đăng nhập riêng, chat được chia đều hoặc theo khối lượng. Đây là cách chính thức và an toàn nhất.
 - **Chia ca:** ví dụ chị trả lời sáng, Phú trả lời tối, hoặc ai mở tin trước người đó theo đến cuối, tránh hai người trả lời một khách.
 
+## Kịch bản cho tình huống khó
+
+Các câu trả lời mẫu dưới đây đã có sẵn trong tab **Công cụ dùng thử**, mục 1, bấm là chép.
+
+| Tình huống | Nên làm | Không nên |
+|---|---|---|
+| Khách so giá với shop khác rẻ hơn | Nói rõ khác biệt có thật (làm mới theo đơn, hộp in tên, giao đúng ngày), gợi ý mẫu rẻ hơn của shop | Chê shop khác, hạ giá ngay lập tức |
+| Khách hỏi giá rồi im lặng | Nhắn lại **một lần** sau 1 đến 2 ngày, nhắc ngày cưới và lịch làm bánh | Nhắn dồn dập nhiều tin |
+| Khách đặt rồi huỷ sát ngày | Có quy định đặt cọc rõ ràng **từ trước** khi nhận đơn, ghi trong tin xác nhận đơn | Tranh cãi, nói nặng lời |
+| Bánh vỡ, móp khi giao | Xin ảnh, xin lỗi, đưa phương án (gửi bù, hoàn một phần) trong ngày | Đổ lỗi cho bên giao hàng trước mặt khách |
+| Khách chê bánh không ngon | Cảm ơn góp ý, hỏi cụ thể, ghi lại để báo xưởng | Phản bác, xoá bình luận hàng loạt |
+| Khách hỏi giấy tờ an toàn thực phẩm | Trả lời đúng giấy tờ shop đang có (xem tab Luật Việt Nam) | Nói "có đủ hết" khi chưa có |
+| Khách đòi giao gấp trong ngày | Hỏi xưởng trước, chỉ nhận khi chắc chắn làm kịp | Nhận đại rồi giao trễ ngày cưới |
+
+> **Quy tắc vàng:** trong mùa cưới, một đơn giao trễ ngày cưới có thể thành video chê lan truyền. Không chắc làm kịp thì đừng nhận.
+
+## Chia ca và theo dõi khách
+
+Khi 2 người cùng trả lời, cần một **bảng theo dõi chung** (Google Sheet là đủ), mỗi khách một dòng:
+
+| Cột | Ví dụ |
+|---|---|
+| Ngày nhắn | 08/12 |
+| Tên TikTok của khách | ngoc.anh99 |
+| Ngày cưới | 28/12 |
+| Số lượng dự kiến | 300 cái |
+| Đã gửi Zalo chưa | Rồi |
+| Trạng thái | Đang hỏi giá / Đã cọc / Đã giao / Huỷ |
+| Người phụ trách | Phú |
+| Ghi chú | Thích tông pastel |
+
+**Quy ước chia ca gợi ý:**
+1. Ca sáng (8h đến 14h) và ca tối (19h đến 23h), mỗi ca một người chính.
+2. Ai mở tin trước thì ghi tên mình vào cột Người phụ trách và theo khách đó đến khi chốt.
+3. Cuối ca, lướt bảng xem còn khách nào chưa được trả lời.
+4. Đặt mục tiêu: trả lời tin đầu tiên trong vòng **5 phút** trong giờ làm.
+
+## Cảnh giác lừa đảo qua tin nhắn
+
+[KINH NGHIỆM] Mùa cưới đơn nhiều, kẻ gian cũng nhiều. Các kiểu hay gặp:
+
+| Kiểu lừa | Dấu hiệu | Cách xử lý |
+|---|---|---|
+| Ảnh chuyển khoản giả | Gửi ảnh chụp "đã chuyển" nhưng tài khoản chưa nhận | **Chỉ tin thông báo của ngân hàng**, không tin ảnh chụp |
+| Giả nhân viên TikTok | Nhắn "kênh vi phạm, bấm link để xác minh", xin mã OTP | TikTok không bao giờ xin mã. Thông báo thật chỉ ở Hộp thư hệ thống |
+| Đặt đơn lớn rồi xin "phí" | Đặt 1.000 hộp, nhờ shop chuyển trước tiền ship, tiền hộp cho "bên thứ ba" | Không chuyển tiền cho ai khi nhận đơn |
+| Gửi file, link lạ | "Mẫu thiệp của em đây", file .apk, link rút gọn | Không mở. Nhờ khách gửi ảnh trực tiếp |
+| Bom hàng | Đặt số lượng lớn, không cọc, gần ngày thì biến mất | Đơn lớn luôn **đặt cọc** |
+
 ## Câu trả lời nhanh nên có
 
 Soạn sẵn 8 đến 10 mẫu: chào, báo giá theo số lượng, gửi mẫu, thời gian đặt trước, phí ship, xác nhận đơn, nhắc khách im lặng (một lần), cảm ơn sau khi nhận. Bản soạn sẵn có ở tab **Công cụ dùng thử**, mục 1.

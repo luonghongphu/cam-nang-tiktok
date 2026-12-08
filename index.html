@@ -144,6 +144,7 @@ const TABS=[
   {id:"live",label:"LIVE",file:"live.md"},
   {id:"quang-cao",label:"Quảng cáo",file:"quang-cao.md"},
   {id:"vi-pham",label:"Vi phạm & gậy",file:"vi-pham.md"},
+  {id:"phap-luat",label:"Luật Việt Nam",file:"phap-luat.md"},
   {id:"meo",label:"Mẹo & lời đồn",file:"meo.md"},
   {id:"cong-cu",label:"Công cụ dùng thử",file:"cong-cu.md"},
 ];
@@ -168,6 +169,7 @@ async function loadTab(id){
   content.querySelectorAll("table").forEach(t=>{const w=document.createElement("div");w.className="table-wrap";t.parentNode.insertBefore(w,t);w.appendChild(t)});
   content.querySelectorAll('a[href^="http"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});
   content.querySelectorAll(".tool").forEach(el=>{const f=TOOLS[el.dataset.tool];if(f)f(el)});
+  content.querySelectorAll('input[type=checkbox]').forEach(c=>{c.disabled=false;c.style.marginRight="6px"});
   buildTOC();window.scrollTo(0,0);document.getElementById("toc").classList.remove("open");
 }
 function buildTOC(){

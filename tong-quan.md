@@ -2,7 +2,7 @@
 
 Cập nhật lần cuối: 08/12/2026. Nguồn chính là các trang chính thức của TikTok (Nguyên tắc cộng đồng bản áp dụng từ 24/09/2026, Trung tâm trợ giúp doanh nghiệp, Seller University Việt Nam). Mỗi tab đều ghi link nguồn ở cuối.
 
-> **Cách đọc nhanh:** đọc hết trang này (khoảng 5 phút) là nắm được 80% điều cần nhớ. Các tab sau là chi tiết, cần mục nào thì mở mục đó. Tab **Công cụ dùng thử** có mẫu tin nhắn bấm là chép, máy soát chữ cấm, máy tạo caption và kịch bản trả lời tự động.
+> **Cách đọc nhanh:** đọc hết trang này (khoảng 5 phút) là nắm được 80% điều cần nhớ. Các tab sau là chi tiết, cần mục nào thì mở mục đó. Tab **Công cụ dùng thử** có mẫu tin nhắn bấm là chép, máy soát chữ cấm, máy tạo caption, kịch bản trả lời tự động và máy tính chi phí quảng cáo.
 
 ## Tình trạng kênh hiện tại
 
@@ -19,7 +19,7 @@ Cập nhật lần cuối: 08/12/2026. Nguồn chính là các trang chính th�
 
 > **Cần kiểm tra ngay:** trang hồ sơ của kênh có dấu hiệu là tài khoản người bán TikTok Shop. Mức chắc chắn trung bình, vì đây là thông tin kỹ thuật trên trang, TikTok không giải thích công khai. Chị mở app, vào hồ sơ xem có mục **Cửa hàng / TikTok Shop / Seller Center** không. Nếu **có**, luật chống kéo khách ra ngoài của TikTok Shop áp dụng cho kênh, và việc để số điện thoại ở bio hay gửi Zalo trong chat Shop là vi phạm.
 
-## 10 điều phải nhớ
+## 11 điều phải nhớ
 
 1. **Gửi số Zalo trong tin nhắn riêng** (hộp thư thường) chưa thấy điều nào cấm. **Không** gửi trong chat người mua của TikTok Shop.
 2. **Không đọc số điện thoại, không nói "nhắn Zalo" khi LIVE.** Ở Việt Nam, LIVE kêu gọi mua ngoài TikTok bị giảm hiển thị.
@@ -28,9 +28,10 @@ Cập nhật lần cuối: 08/12/2026. Nguồn chính là các trang chính th�
 5. **Không dùng app trả lời hộ, app nuôi nick, VPN.** TikTok cấm công cụ tự động lách hệ thống.
 6. **Dùng nhạc trong thư viện nhạc thương mại** nếu là tài khoản doanh nghiệp hoặc chạy quảng cáo.
 7. **Không nói bánh "chữa", "tốt cho sức khoẻ", "rẻ nhất", "100%"**, nhất là trong quảng cáo.
-8. **Gậy (strike) hết hạn sau 90 ngày.** Xoá video vi phạm **không** xoá gậy. Bị oan thì kháng nghị.
-9. **Trả lời tin nhắn nhanh.** TikTok khuyên trả lời trong vòng 3 phút với quảng cáo tin nhắn. Chia ca trả lời, dùng tin chào tự động.
-10. **Đăng nhập nhiều máy được**, nhưng giữ 2 đến 3 máy cố định, đừng đăng xuất đăng nhập liên tục.
+8. **LIVE không phát video quay sẵn, không quay số may rủi, không chiếu ảnh che quá nửa màn hình.** Chi tiết các câu không được nói ở tab LIVE.
+9. **Gậy (strike) hết hạn sau 90 ngày.** Xoá video vi phạm **không** xoá gậy. Bị oan thì kháng nghị.
+10. **Trả lời tin nhắn nhanh.** TikTok khuyên trả lời trong vòng 3 phút với quảng cáo tin nhắn. Chia ca trả lời, dùng tin chào tự động.
+11. **Đăng nhập nhiều máy được**, nhưng giữ 2 đến 3 máy cố định, đừng đăng xuất đăng nhập liên tục.
 
 ## Bảng được và không được
 
@@ -53,11 +54,20 @@ Cột **Độ chắc chắn** cho biết nhãn dựa vào đâu:
 | Chạy quảng cáo kéo khách về Zalo | [ĐƯỢC] qua quảng cáo tin nhắn chính thức nối Zalo OA | [ĐƯỢC] | **Luật ghi rõ:** TikTok có hướng dẫn chính thức cách nối Zalo OA ([nguồn](https://ads.tiktok.com/resources/help/article/how-to-set-up-direct-integration-with-zalo-for-instant-messaging-ads)) |
 | Xin đánh giá 5 sao đổi quà | [CẨN THẬN] | [CẤM] | Kênh thường: **suy ra**. Kênh Shop: **luật ghi rõ** cấm xin đánh giá tốt hoặc tặng quà đổi đánh giá ([nguồn](https://seller-vn.tiktok.com/university/essay?knowledge_id=8692722068424464&lang=en)) |
 
-## Ba việc nên làm trong tuần này
+## Luật Việt Nam cần biết ngay
+
+- Từ **01/07/2026**, người livestream bán hàng phải **xác thực danh tính** với nền tảng.
+- Doanh thu cả năm **từ 1 tỷ đồng trở xuống** không phải nộp thuế GTGT và thu nhập cá nhân (từ 01/01/2026). Bán qua TikTok Shop có thể bị sàn khấu trừ trước, được xin hoàn.
+- Bánh làm tại nhà cần **giấy an toàn thực phẩm** (giấy chứng nhận hoặc bản cam kết tuỳ trường hợp). Quy định năm 2026 có thay đổi, nên hỏi Phòng Y tế quận/huyện.
+
+Chi tiết và danh sách câu hỏi cho cơ quan địa phương ở tab **Luật Việt Nam**.
+
+## Bốn việc nên làm trong tuần này
 
 1. **Xác định kênh có TikTok Shop hay không** (xem hướng dẫn ở trên). Kết quả này quyết định cách gửi số Zalo.
 2. **Soạn sẵn mẫu tin nhắn và chia ca trả lời.** Dùng tab Công cụ dùng thử, mục 1.
-3. **Cân nhắc chuyển sang tài khoản doanh nghiệp và xác minh** để bật tin chào và trả lời theo từ khoá (xem tab Tin nhắn & Zalo).
+3. **Gọi hỏi Phòng Y tế quận/huyện về giấy an toàn thực phẩm** (câu hỏi soạn sẵn ở tab Luật Việt Nam).
+4. **Cân nhắc chuyển sang tài khoản doanh nghiệp và xác minh** để bật tin chào và trả lời theo từ khoá (xem tab Tin nhắn & Zalo).
 
 ## Ký hiệu trong cẩm nang
 
