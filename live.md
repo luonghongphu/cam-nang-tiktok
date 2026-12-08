@@ -11,9 +11,9 @@
 |---|---|---|
 | Đọc số điện thoại, nói "nhắn Zalo đặt hàng" | [CẨN THẬN] kênh thường, [CẤM] kênh có Shop | Ở nước có TikTok Shop như Việt Nam, TikTok **giảm hiển thị** nội dung kêu gọi mua ngoài TikTok |
 | Giơ mã QR, ghi số Zalo trên bảng sau lưng | [CẨN THẬN] / [CẤM] | Cùng lý do trên |
-| Phát lại video, LIVE của người khác | [CẤM] | Phát nội dung của người khác khi không được phép có thể bị hạn chế |
+| Phát lại video, LIVE của người khác | [CẨN THẬN] | Phát nội dung của người khác khi không được phép có thể bị hạn chế (luật ghi rõ, mức "có thể bị hạn chế") |
 | Phát video quay sẵn giả làm LIVE | [CẨN THẬN] | TikTok nhấn mạnh LIVE phải là trực tiếp, thật; nội dung không nguyên bản không được đề xuất |
-| Xin quà, xin tim, xin follow để đổi khuyến mãi | [CẤM] | Mồi tương tác bị loại khỏi đề xuất |
+| Xin quà, xin tim, xin follow để đổi khuyến mãi | [CẨN THẬN] | Nội dung dụ người khác tăng tương tác không được đề xuất. TikTok không ghi là bị phạt |
 | Hứa hẹn quá đà, nói bánh chữa bệnh | [CẤM] | Gây hiểu lầm cho người mua |
 | Để khách mời nói bậy, vi phạm | [CẨN THẬN] | Chủ phòng chịu trách nhiệm, có thể mất quyền mời khách |
 | Dùng công cụ bên ngoài (đọc bình luận, dịch giọng nói) | [CẨN THẬN] | Chủ phòng chịu trách nhiệm nội dung các công cụ đó tạo ra |

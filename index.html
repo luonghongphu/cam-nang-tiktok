@@ -69,6 +69,9 @@
   article th,article td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
   article th{background:var(--surface-2);font-weight:600}
   article tr:last-child td{border-bottom:none}
+  article table:has(th:nth-child(4)){min-width:760px}
+  article table:has(th:nth-child(4)) th:nth-child(4){width:42%}
+  article td a{white-space:nowrap}
   :target{scroll-margin-top:130px}
   .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.03em;padding:1px 8px;border-radius:999px;vertical-align:2px;margin-right:4px}
   .t-ok{background:var(--ok-soft);color:var(--ok)} .t-no{background:var(--bad-soft);color:var(--bad)}

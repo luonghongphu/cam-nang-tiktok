@@ -44,7 +44,8 @@
 | Ghi số Zalo, link trong caption, LIVE (kênh có Shop) | Chuyển hướng khách | Chỉ gửi trong tin nhắn riêng |
 | Dùng nhạc ngoài thư viện thương mại | Bản quyền | Dùng nhạc thương mại hoặc âm thanh tự thu |
 | Đăng lại video của người khác | Nội dung không nguyên bản | Tự quay |
-| Xin tim, follow chéo, mua follow | Tương tác giả | Không làm |
+| Mua follow, mua tim | Tương tác giả (bị cấm) | Không làm |
+| Xin tim, follow chéo | Không được đề xuất (không bị phạt) | Không làm |
 | Không bật nhãn nội dung thương mại | Thương mại không công khai | Bật khi đăng |
 | Đăng ảnh đơn có tên, số của khách | Quyền riêng tư | Che thông tin trước khi đăng |
 | Nhắn tin hàng loạt cho người lạ | Spam | Chỉ nhắn người đã hỏi |

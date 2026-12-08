@@ -14,7 +14,7 @@ Theo bài giải thích chính thức của TikTok về trang **Dành cho bạn*
 ## Video nào không được đề xuất
 
 - [CẤM] Video spam, đăng trùng, video không phải của mình (đăng lại video người khác).
-- [CẤM] Video xin tim, xin follow, "follow để nhận quà": bị loại khỏi trang Dành cho bạn.
+- [CẨN THẬN] Video xin tim, xin follow, "follow để nhận quà": không bị phạt nhưng bị loại khỏi trang Dành cho bạn.
 - [CẨN THẬN] Video vừa đăng hoặc đang được duyệt: chưa được đề xuất ngay, bình thường.
 - [CẨN THẬN] Kênh đăng **nhiều** video không đủ chuẩn đề xuất có thể bị hạn chế cả kênh, khó tìm thấy hơn, dù chưa vi phạm luật.
 - [CẨN THẬN] Video **quảng bá bán hàng mà không bật nhãn nội dung thương mại** có thể bị giảm hiển thị. Tái phạm nhiều có thể bị tạm cấm đăng.

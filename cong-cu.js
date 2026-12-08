@@ -71,7 +71,7 @@ const LUAT = [
   {id:"suckhoe", ten:"Nói về công dụng sức khoẻ", re:/(chữa|trị bệnh|giảm cân|không gây béo|tốt cho sức khỏe|tốt cho sức khoẻ|bổ dưỡng|tăng đề kháng)/gi,
    muc:{video:"no",bio:"no",live:"no",dm:"warn",shopchat:"no",comment:"warn"}},
   {id:"moi", ten:"Mồi tương tác (xin tim, follow để nhận...)", re:/(follow chéo|tương tác chéo|thả tim để|like để|follow để|share để|chia sẻ để|tim để nhận|bình luận để nhận|cmt để nhận)/gi,
-   muc:{video:"no",bio:"warn",live:"no",dm:"warn",shopchat:"warn",comment:"warn"}},
+   muc:{video:"warn",bio:"warn",live:"warn",dm:"warn",shopchat:"warn",comment:"warn"}},
   {id:"review", ten:"Đổi quà lấy đánh giá", re:/(đánh giá 5 sao|review 5 sao|5 sao (tặng|được|nhận)|đánh giá tốt (tặng|nhận))/gi,
    muc:{video:"warn",bio:"warn",live:"warn",dm:"warn",shopchat:"no",comment:"warn"}},
 ];
@@ -82,7 +82,7 @@ const LYDO = {
   zalo:null, mxh:null, link:null, qr:null,
   phongdai:{warn:"Chính sách quảng cáo cấm hứa hẹn quá đà. Đăng thường thì không phạt ngay, nhưng nên nói cụ thể (làm mới theo đơn, hộp in tên) thay vì tự nhận nhất."},
   suckhoe:{no:"Bánh không phải thuốc. Nói công dụng sức khoẻ dễ bị coi là gây hiểu lầm, quảng cáo sẽ bị từ chối.",warn:"Tránh nói công dụng sức khoẻ khi chưa có giấy tờ chứng minh."},
-  moi:{no:"Nguyên tắc cộng đồng: nội dung dụ người khác thả tim, follow để tăng số sẽ bị loại khỏi trang Dành cho bạn.",warn:"Dễ bị coi là mồi tương tác, nên bỏ."},
+  moi:{warn:"Nguyên tắc cộng đồng: nội dung dụ người khác thả tim, follow để tăng số không được đưa lên trang Dành cho bạn. Không bị phạt nhưng mất lượt xem."},
   review:{no:"Chính sách chat TikTok Shop cấm xin đánh giá tốt hoặc tặng quà đổi đánh giá.",warn:"Nếu có TikTok Shop thì việc này bị cấm, kênh thường cũng không nên."},
 };
 ["zalo","mxh","link","qr"].forEach(k=>LYDO[k]=LYDO.sdt);

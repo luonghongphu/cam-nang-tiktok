@@ -24,7 +24,7 @@ Cập nhật lần cuối: 08/12/2026. Nguồn chính là các trang chính th�
 1. **Gửi số Zalo trong tin nhắn riêng** (hộp thư thường) chưa thấy điều nào cấm. **Không** gửi trong chat người mua của TikTok Shop.
 2. **Không đọc số điện thoại, không nói "nhắn Zalo" khi LIVE.** Ở Việt Nam, LIVE kêu gọi mua ngoài TikTok bị giảm hiển thị.
 3. **Caption và chữ trên video không ghi số điện thoại, Zalo, link.** Thay bằng "nhắn tin cho shop".
-4. **Không mua follow, không follow chéo, không xin tim đổi quà.** Video dụ người khác tăng tương tác sẽ không được đưa lên trang Dành cho bạn.
+4. **Không mua follow, mua tim** (bị cấm). **Không follow chéo, không xin tim đổi quà**: TikTok không phạt nhưng video kiểu này không được đưa lên trang Dành cho bạn.
 5. **Không dùng app trả lời hộ, app nuôi nick, VPN.** TikTok cấm công cụ tự động lách hệ thống.
 6. **Dùng nhạc trong thư viện nhạc thương mại** nếu là tài khoản doanh nghiệp hoặc chạy quảng cáo.
 7. **Không nói bánh "chữa", "tốt cho sức khoẻ", "rẻ nhất", "100%"**, nhất là trong quảng cáo.
@@ -34,18 +34,24 @@ Cập nhật lần cuối: 08/12/2026. Nguồn chính là các trang chính th�
 
 ## Bảng được và không được
 
-| Việc | Kênh thường | Kênh có TikTok Shop |
-|---|---|---|
-| Gửi số Zalo trong tin nhắn riêng | [ĐƯỢC] | [CẨN THẬN] chỉ ở hộp thư thường, không ở chat người mua |
-| Gửi số Zalo trong chat người mua TikTok Shop | không áp dụng | [CẤM] |
-| Số điện thoại, Zalo ở bio | [CẨN THẬN] | [CẤM] |
-| Số điện thoại, Zalo, link trong caption, video | [CẨN THẬN] | [CẤM] |
-| Nói "nhắn Zalo đặt hàng" khi LIVE | [CẨN THẬN] bị giảm hiển thị | [CẤM] |
-| Tin chào, trả lời tự động của TikTok | [ĐƯỢC] cần tài khoản doanh nghiệp đã xác minh | [ĐƯỢC] |
-| Mua follow, tim, follow chéo | [CẤM] | [CẤM] |
-| Phát lại video quay sẵn của người khác trên LIVE | [CẤM] | [CẤM] |
-| Chạy quảng cáo kéo khách về Zalo | [ĐƯỢC] qua quảng cáo tin nhắn chính thức nối Zalo OA | [ĐƯỢC] |
-| Xin đánh giá 5 sao đổi quà | [CẨN THẬN] | [CẤM] |
+Cột **Độ chắc chắn** cho biết nhãn dựa vào đâu:
+
+- **Luật ghi rõ:** trang chính thức của TikTok có câu nói thẳng việc này.
+- **Suy ra:** TikTok không có điều cấm, hoặc chỉ có luật gần giống. Nhãn là đánh giá rủi ro của cẩm nang, không phải lời TikTok.
+
+| Việc | Kênh thường | Kênh có TikTok Shop | Độ chắc chắn và nguồn |
+|---|---|---|---|
+| Gửi số Zalo trong tin nhắn riêng | [ĐƯỢC] | [CẨN THẬN] chỉ ở hộp thư thường, không ở chat người mua | Kênh thường: **suy ra**, Nguyên tắc cộng đồng không có điều cấm ([nguồn](https://www.tiktok.com/safety/en/policies-and-engagement/accounts-features)). Kênh Shop: **suy ra**, luật chat Shop áp dụng cho "hệ thống tin nhắn trong app", chưa rõ có tính hộp thư thường không ([nguồn](https://seller-vn.tiktok.com/university/essay?knowledge_id=8692722068424464&lang=en)) |
+| Gửi số Zalo trong chat người mua TikTok Shop | không áp dụng | [CẤM] | **Luật ghi rõ:** cấm gửi thông tin liên hệ cá nhân, link, mã QR, kéo người mua ra ngoài. Không nhắc đích danh chữ "Zalo" ([nguồn](https://seller-vn.tiktok.com/university/essay?knowledge_id=8692722068424464&lang=en)) |
+| Số điện thoại, Zalo ở bio | [CẨN THẬN] | [CẤM] | Kênh thường: **suy ra**, không có điều cấm. Kênh Shop: **luật ghi rõ** số điện thoại, tên mạng xã hội, link, ID ở bio ([nguồn](https://seller-vn.tiktok.com/university/essay?knowledge_id=6837787798587138&lang=en), cập nhật 14/10/2026) |
+| Số điện thoại, Zalo, link trong caption, video | [CẨN THẬN] | [CẤM] | Kênh thường: **suy ra**, chỉ link dẫn tới nội dung vi phạm mới bị gỡ ([nguồn](https://www.tiktok.com/safety/en/policies-and-engagement/accounts-features)). Kênh Shop: **luật ghi rõ**, áp dụng cho video, LIVE, phần mô tả ([nguồn](https://seller-vn.tiktok.com/university/essay?knowledge_id=6837787798587138&lang=en)) |
+| Nói "nhắn Zalo đặt hàng" khi LIVE | [CẨN THẬN] bị giảm hiển thị | [CẤM] | Cả hai: **luật ghi rõ**. Ở nước có TikTok Shop như Việt Nam, nội dung kêu gọi mua ngoài TikTok bị giảm hiển thị ([nguồn](https://www.tiktok.com/safety/en/policies-and-engagement/accounts-features), áp dụng từ 24/09/2026); Shop cấm cả trong livestream ([nguồn](https://seller-vn.tiktok.com/university/essay?knowledge_id=6837787798587138&lang=en)) |
+| Tin chào, trả lời tự động của TikTok | [ĐƯỢC] cần tài khoản doanh nghiệp đã xác minh | [ĐƯỢC] cũng cần tài khoản doanh nghiệp đã xác minh | **Luật ghi rõ:** tài khoản cá nhân thường không dùng được ([nguồn](https://ads.tiktok.com/help/article/navigate-auto-message-business-accounts?lang=en), cập nhật 05/2026) |
+| Mua follow, mua tim | [CẤM] | [CẤM] | **Luật ghi rõ:** cấm mua bán dịch vụ tăng tương tác giả; follow, tim giả bị xoá ([nguồn](https://www.tiktok.com/community-guidelines/en/integrity-authenticity)) |
+| Follow chéo, xin tim đổi quà | [CẨN THẬN] không được đề xuất | [CẨN THẬN] không được đề xuất | **Luật gần giống:** nội dung dụ người khác tăng tim, follow sẽ không được lên trang Dành cho bạn. TikTok không gọi tên "follow chéo" và không ghi là bị phạt ([nguồn](https://www.tiktok.com/community-guidelines/en/integrity-authenticity)) |
+| Phát lại video, LIVE của người khác trên LIVE | [CẨN THẬN] có thể bị hạn chế | [CẨN THẬN] có thể bị hạn chế | **Luật ghi rõ:** phát nội dung của người khác khi không được phép "có thể bị hạn chế" ([nguồn](https://www.tiktok.com/safety/en/policies-and-engagement/accounts-features)) |
+| Chạy quảng cáo kéo khách về Zalo | [ĐƯỢC] qua quảng cáo tin nhắn chính thức nối Zalo OA | [ĐƯỢC] | **Luật ghi rõ:** TikTok có hướng dẫn chính thức cách nối Zalo OA ([nguồn](https://ads.tiktok.com/resources/help/article/how-to-set-up-direct-integration-with-zalo-for-instant-messaging-ads)) |
+| Xin đánh giá 5 sao đổi quà | [CẨN THẬN] | [CẤM] | Kênh thường: **suy ra**. Kênh Shop: **luật ghi rõ** cấm xin đánh giá tốt hoặc tặng quà đổi đánh giá ([nguồn](https://seller-vn.tiktok.com/university/essay?knowledge_id=8692722068424464&lang=en)) |
 
 ## Ba việc nên làm trong tuần này
 
