@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cẩm nang TikTok bán hàng</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<style>
+  :root{
+    --bg:#faf7f4; --surface:#ffffff; --surface-2:#f4eee8; --fg:#231a17; --muted:#6b5d57;
+    --line:#eadfd6; --accent:#a3242f; --accent-soft:#f7e4e3; --accent-2:#9a6a12; --gold-soft:#f6ecd6;
+    --ok:#2f7d4f; --ok-soft:#e3f1e8; --warn:#a35a00; --warn-soft:#fbecd6; --bad:#b3261e; --bad-soft:#fbe1df;
+    --code-bg:#f6f0ea; --mark:#fde68a; --shadow:0 1px 3px rgba(60,30,20,.06); --maxw:780px;
+  }
+  :root[data-theme="dark"]{
+    --bg:#15110f; --surface:#1d1816; --surface-2:#26201d; --fg:#f1e9e4; --muted:#b2a39b;
+    --line:#352c28; --accent:#f08a8f; --accent-soft:#3a2224; --accent-2:#e2b356; --gold-soft:#332a18;
+    --ok:#7ccf9b; --ok-soft:#1d3226; --warn:#f0b35c; --warn-soft:#3a2b16; --bad:#f28b82; --bad-soft:#3d1e1c;
+    --code-bg:#211b18; --mark:#7c6a1e; --shadow:0 1px 3px rgba(0,0,0,.3); color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--fg);margin:0;font-family:"Be Vietnam Pro",-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+  .bar-in{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  .bar-top{display:flex;align-items:center;gap:12px;padding-block:10px}
+  .brand{font-family:Lora,serif;font-weight:700;font-size:1.12rem;display:flex;align-items:center;gap:10px;min-width:0}
+  .brand .seal{width:26px;height:26px;border-radius:7px;background:var(--accent);color:#fff;display:grid;place-items:center;
+    font-family:Lora,serif;font-size:.8rem;flex:none}
+  .brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bar-actions{margin-left:auto;display:flex;gap:8px;flex:none}
+  .btn{border:1px solid var(--line);background:var(--surface-2);color:var(--fg);cursor:pointer;border-radius:9px;
+    height:36px;padding:0 12px;font-size:.88rem;font-family:inherit;font-weight:500}
+  .btn:hover{border-color:var(--accent)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  :root[data-theme="dark"] .btn.primary{color:#15110f}
+  #tocToggle{display:none}
+  nav.tabs{display:flex;gap:4px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+  nav.tabs::-webkit-scrollbar{display:none}
+  .tab{border:1px solid transparent;background:transparent;color:var(--muted);cursor:pointer;padding:7px 13px;border-radius:10px;
+    font-size:.9rem;font-weight:600;white-space:nowrap;font-family:inherit}
+  .tab:hover{color:var(--fg);background:var(--surface-2)}
+  .tab[aria-selected="true"]{color:#fff;background:var(--accent)}
+  :root[data-theme="dark"] .tab[aria-selected="true"]{color:#15110f}
+  .shell{max-width:1180px;margin:0 auto;display:flex;gap:30px;align-items:flex-start;
+    padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:26px}
+  aside.toc{position:sticky;top:calc(118px + env(safe-area-inset-top,0px));flex:none;width:250px;max-height:calc(100vh - 140px);overflow:auto;padding-right:6px}
+  .toc h4{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
+  .toc ul{list-style:none;margin:0;padding:0}
+  .toc a{display:block;color:var(--muted);font-size:.86rem;padding:4px 8px;border-radius:7px;border-left:2px solid transparent;line-height:1.35}
+  .toc a:hover{color:var(--fg);background:var(--surface-2);text-decoration:none}
+  .toc a.h3{padding-left:18px;font-size:.82rem}
+  .toc a.active{color:var(--accent);border-left-color:var(--accent);background:var(--accent-soft);font-weight:600}
+  main{flex:1 1 auto;min-width:0;max-width:var(--maxw)}
+  article h1{font-family:Lora,serif;font-size:1.85rem;line-height:1.25;margin:.2em 0 .5em;text-wrap:balance}
+  article h2{font-family:Lora,serif;font-size:1.38rem;line-height:1.3;margin:2em 0 .6em;padding-top:.6em;border-top:1px solid var(--line);text-wrap:balance}
+  article h3{font-size:1.08rem;margin:1.6em 0 .4em;text-wrap:balance}
+  article p{margin:.7em 0} article ul,article ol{margin:.6em 0;padding-left:1.4em} article li{margin:.3em 0}
+  article blockquote{border-left:3px solid var(--accent-2);background:var(--gold-soft);margin:1em 0;padding:.6em 14px;border-radius:0 10px 10px 0}
+  article blockquote p{margin:.3em 0}
+  article code{background:var(--code-bg);border:1px solid var(--line);border-radius:5px;padding:.05em .35em;font-size:.88em}
+  .table-wrap{overflow-x:auto;margin:1.1em 0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  article table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:460px}
+  article th,article td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  article th{background:var(--surface-2);font-weight:600}
+  article tr:last-child td{border-bottom:none}
+  :target{scroll-margin-top:130px}
+  .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.03em;padding:1px 8px;border-radius:999px;vertical-align:2px;margin-right:4px}
+  .t-ok{background:var(--ok-soft);color:var(--ok)} .t-no{background:var(--bad-soft);color:var(--bad)}
+  .t-warn{background:var(--warn-soft);color:var(--warn)} .t-src{background:var(--surface-2);color:var(--muted)}
+  .t-rumor{background:var(--gold-soft);color:var(--accent-2)}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;font-size:.85rem;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:10px 12px;background:var(--surface);margin:0 0 20px}
+  /* tools */
+  .tool{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px;margin:16px 0 28px;box-shadow:var(--shadow)}
+  .tool label{font-size:.85rem;font-weight:600;color:var(--muted);display:block;margin:10px 0 4px}
+  .tool textarea,.tool input,.tool select{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:9px;padding:9px 11px;font:inherit;font-size:.93rem}
+  .tool textarea{min-height:110px;resize:vertical}
+  .row{display:flex;gap:10px;flex-wrap:wrap} .row>*{flex:1 1 180px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+  .chip{border:1px solid var(--line);background:var(--surface-2);color:var(--fg);border-radius:999px;padding:4px 12px;font-size:.84rem;cursor:pointer;font-family:inherit}
+  .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  :root[data-theme="dark"] .chip.on{color:#15110f}
+  .card{border:1px solid var(--line);border-radius:11px;padding:12px 14px;margin:10px 0;background:var(--bg)}
+  .card h5{margin:0 0 6px;font-size:.92rem}
+  .card pre{white-space:pre-wrap;font-family:inherit;margin:0 0 8px;font-size:.93rem}
+  .out{margin-top:12px}
+  .hit{border-left:3px solid var(--bad);background:var(--bad-soft);padding:8px 12px;border-radius:0 9px 9px 0;margin:8px 0;font-size:.92rem}
+  .hit.warn{border-color:var(--warn);background:var(--warn-soft)}
+  .hit.ok{border-color:var(--ok);background:var(--ok-soft)}
+  .chat{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px;height:300px;overflow:auto;display:flex;flex-direction:column;gap:8px}
+  .msg{max-width:82%;padding:8px 12px;border-radius:14px;font-size:.92rem;white-space:pre-wrap}
+  .msg.me{align-self:flex-end;background:var(--accent);color:#fff;border-bottom-right-radius:4px}
+  :root[data-theme="dark"] .msg.me{color:#15110f}
+  .msg.bot{align-self:flex-start;background:var(--surface-2);border-bottom-left-radius:4px}
+  .msg.note{align-self:center;font-size:.78rem;color:var(--muted);background:none}
+  .small{font-size:.82rem;color:var(--muted)}
+  .copied{color:var(--ok);font-size:.82rem;margin-left:8px}
+  @media (max-width:880px){
+    aside.toc{position:fixed;inset:0;width:auto;max-height:none;z-index:40;background:var(--bg);padding:16px;display:none;overflow:auto}
+    aside.toc.open{display:block} #tocToggle{display:inline-block} main{max-width:100%}
+  }
+  @media (min-width:881px){.toc-close{display:none}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <div class="bar-top">
+    <div class="brand"><span class="seal">Hỷ</span><span>Cẩm nang TikTok bán hàng</span></div>
+    <div class="bar-actions">
+      <button class="btn" id="tocToggle">Mục lục</button>
+      <button class="btn" id="themeBtn">Nền tối</button>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+</div></header>
+<div class="shell">
+  <aside class="toc" id="toc">
+    <div class="toc-close" style="text-align:right;margin-bottom:8px"><button class="btn" id="tocCloseBtn">Đóng</button></div>
+    <h4>Mục lục</h4><ul id="tocList"></ul>
+  </aside>
+  <main>
+    <div class="legend">
+      <span><span class="tag t-ok">ĐƯỢC</span>được làm</span>
+      <span><span class="tag t-no">CẤM</span>TikTok cấm hoặc phạt</span>
+      <span><span class="tag t-warn">CẨN THẬN</span>không cấm nhưng dễ bị hạn chế</span>
+      <span><span class="tag t-rumor">KINH NGHIỆM</span>lời đồn, mẹo cộng đồng, chưa được TikTok xác nhận</span>
+    </div>
+    <article id="content" aria-live="polite"></article>
+  </main>
+</div>
+<script>
+const TABS=[
+  {id:"tong-quan",label:"Bắt đầu ở đây",file:"tong-quan.md"},
+  {id:"tin-nhan",label:"Tin nhắn & Zalo",file:"tin-nhan.md"},
+  {id:"dang-video",label:"Đăng video",file:"dang-video.md"},
+  {id:"live",label:"LIVE",file:"live.md"},
+  {id:"quang-cao",label:"Quảng cáo",file:"quang-cao.md"},
+  {id:"vi-pham",label:"Vi phạm & gậy",file:"vi-pham.md"},
+  {id:"meo",label:"Mẹo & lời đồn",file:"meo.md"},
+  {id:"cong-cu",label:"Công cụ dùng thử",file:"cong-cu.md"},
+];
+const content=document.getElementById("content"),tocList=document.getElementById("tocList"),tabsEl=document.getElementById("tabs");
+const cache={};let observer=null;
+TABS.forEach(t=>{const b=document.createElement("button");b.className="tab";b.textContent=t.label;b.dataset.id=t.id;
+  b.setAttribute("role","tab");b.onclick=()=>{location.hash=t.id};tabsEl.appendChild(b)});
+function slug(s,i){return (s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,40)||"h")+"-"+i}
+async function getMd(f){if(cache[f])return cache[f];try{const r=await fetch(f);if(!r.ok)throw 0;return cache[f]=await r.text()}catch(e){return "# Chưa tải được nội dung\n\nKhông đọc được file **"+f+"**."}}
+function decorate(html){
+  return html
+    .replace(/\[ĐƯỢC\]/g,'<span class="tag t-ok">ĐƯỢC</span>')
+    .replace(/\[CẤM\]/g,'<span class="tag t-no">CẤM</span>')
+    .replace(/\[CẨN THẬN\]/g,'<span class="tag t-warn">CẨN THẬN</span>')
+    .replace(/\[KINH NGHIỆM\]/g,'<span class="tag t-rumor">KINH NGHIỆM</span>')
+    .replace(/<p>::tool:(\w+)::<\/p>/g,(m,n)=>'<div class="tool" data-tool="'+n+'"></div>');
+}
+async function loadTab(id){
+  const tab=TABS.find(t=>t.id===id)||TABS[0];
+  [...tabsEl.children].forEach(b=>b.setAttribute("aria-selected",String(b.dataset.id===tab.id)));
+  content.innerHTML=decorate(marked.parse(await getMd(tab.file)));
+  content.querySelectorAll("table").forEach(t=>{const w=document.createElement("div");w.className="table-wrap";t.parentNode.insertBefore(w,t);w.appendChild(t)});
+  content.querySelectorAll('a[href^="http"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer"});
+  content.querySelectorAll(".tool").forEach(el=>{const f=TOOLS[el.dataset.tool];if(f)f(el)});
+  buildTOC();window.scrollTo(0,0);document.getElementById("toc").classList.remove("open");
+}
+function buildTOC(){
+  tocList.innerHTML="";if(observer)observer.disconnect();const links=[];
+  const heads=content.querySelectorAll("h2,h3");
+  heads.forEach((h,i)=>{const id=slug(h.textContent,i);h.id=id;const li=document.createElement("li"),a=document.createElement("a");
+    a.href="#"+id;a.textContent=h.textContent;a.className=h.tagName==="H3"?"h3":"h2";
+    a.onclick=e=>{e.preventDefault();h.scrollIntoView({behavior:"smooth"});document.getElementById("toc").classList.remove("open")};
+    li.appendChild(a);tocList.appendChild(li);links.push(a)});
+  observer=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+en.target.id))}),{rootMargin:"-120px 0px -70% 0px"});
+  heads.forEach(h=>observer.observe(h));
+}
+function currentTab(){const h=location.hash.slice(1);return TABS.find(t=>t.id===h)?h:TABS[0].id}
+window.addEventListener("hashchange",()=>{if(TABS.find(t=>t.id===location.hash.slice(1)))loadTab(currentTab())});
+const root=document.documentElement;
+function setTheme(t){root.setAttribute("data-theme",t);try{localStorage.setItem("cntt-theme",t)}catch(e){}
+  document.getElementById("themeBtn").textContent=t==="dark"?"Nền sáng":"Nền tối"}
+try{setTheme(localStorage.getItem("cntt-theme")||"light")}catch(e){setTheme("light")}
+document.getElementById("themeBtn").onclick=()=>setTheme(root.getAttribute("data-theme")==="dark"?"light":"dark");
+document.getElementById("tocToggle").onclick=()=>document.getElementById("toc").classList.toggle("open");
+document.getElementById("tocCloseBtn").onclick=()=>document.getElementById("toc").classList.remove("open");
+
+/* ---------- Công cụ ---------- */
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function copyBtn(getText){const b=document.createElement("button");b.className="btn";b.textContent="Sao chép";
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(getText())}catch(e){const t=document.createElement("textarea");t.value=getText();document.body.appendChild(t);t.select();document.execCommand("copy");t.remove()}
+    b.textContent="Đã chép";setTimeout(()=>b.textContent="Sao chép",1500)};return b}
+const TOOLS={};
+</script>
+<script src="cong-cu.js"></script>
+<script>loadTab(currentTab());</script>
+</body>
+</html>
