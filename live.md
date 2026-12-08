@@ -96,6 +96,8 @@ Mức: [CẤM]. TikTok Shop Việt Nam cấm cờ bạc và **trò chơi có y�
 - Với kênh có TikTok Shop: xoá nội dung, **đình chỉ chức năng LIVE**, nặng nhất là **đóng tài khoản**.
 - Vi phạm lặp lại, hoặc lách lệnh cấm bằng tài khoản khác: **khoá tài khoản**.
 
+> **Nếu kênh có TikTok Shop:** được ghim **giỏ hàng** để khách mua ngay trong LIVE, và tặng quà hợp lệ bằng công cụ **LIVE Giveaway**. Xem tab **Nếu có TikTok Shop**.
+
 ## Checklist trước, trong và sau LIVE
 
 **Trước LIVE (30 phút):**

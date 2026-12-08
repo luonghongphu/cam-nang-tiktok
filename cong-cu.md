@@ -4,7 +4,7 @@ Năm công cụ chạy ngay trên trang, không gửi dữ liệu đi đâu. Dù
 
 ## 1. Mẫu tin nhắn bấm là chép
 
-Chọn nhóm, bấm **Sao chép**, dán vào TikTok hoặc Zalo. Mẫu "Xin Zalo" chỉ dùng ở hộp thư thường, không dùng trong chat người mua TikTok Shop.
+Chọn nhóm, bấm **Sao chép**, dán vào TikTok hoặc Zalo. Mẫu "Xin Zalo" chỉ dùng cho kênh không có Shop, ở hộp thư thường. Kênh có Shop dùng nhóm mẫu **Trong TikTok Shop**.
 
 ::tool:mautin::
 

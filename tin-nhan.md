@@ -21,6 +21,8 @@ Phần quan trọng nhất trong mùa cưới: khách nhắn nhiều, trả lờ
 
 > **Mẹo an toàn:** nếu kênh có TikTok Shop, khách hỏi trong chat đơn hàng thì trả lời ngay trong TikTok. Chỉ đưa số Zalo khi khách nhắn ở hộp thư thường của tài khoản, và chỉ khi khách tự hỏi hoặc cần gửi nhiều ảnh mẫu.
 
+> **Nếu kênh có TikTok Shop:** cách chia nhau trả lời chính thức là tạo **tài khoản phụ chăm sóc khách** trong Seller Center, và tỉ lệ trả lời trong 12 giờ bị chấm điểm. Chi tiết ở tab **Nếu có TikTok Shop**.
+
 ## Có nên chủ động nhắn tin cho nhiều người không?
 
 [CẤM] **Không nên.** Nhắn hàng loạt cho người chưa hỏi là dạng spam. TikTok Shop còn ghi rõ cấm tin nhắn không được yêu cầu. Chủ động nhắn thì chỉ nhắn lại **khách đã từng hỏi**, **một lần**, nội dung riêng cho từng người.

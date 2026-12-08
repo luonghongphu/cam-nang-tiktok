@@ -17,7 +17,7 @@ Cập nhật lần cuối: 08/12/2026. Nguồn chính là các trang chính th�
 | Tài khoản doanh nghiệp | Chưa thấy | Chưa dùng được tin nhắn tự động |
 | Bio | Có số điện thoại viết bằng chữ | Có rủi ro nếu kênh đã gắn TikTok Shop |
 
-> **Cần kiểm tra ngay:** trang hồ sơ của kênh có dấu hiệu là tài khoản người bán TikTok Shop. Mức chắc chắn trung bình, vì đây là thông tin kỹ thuật trên trang, TikTok không giải thích công khai. Chị mở app, vào hồ sơ xem có mục **Cửa hàng / TikTok Shop / Seller Center** không. Nếu **có**, luật chống kéo khách ra ngoài của TikTok Shop áp dụng cho kênh, và việc để số điện thoại ở bio hay gửi Zalo trong chat Shop là vi phạm.
+> **Cần kiểm tra ngay:** trang hồ sơ của kênh có dấu hiệu là tài khoản người bán TikTok Shop. Mức chắc chắn trung bình, vì đây là thông tin kỹ thuật trên trang, TikTok không giải thích công khai. Chị mở app, vào hồ sơ xem có mục **Cửa hàng / TikTok Shop / Seller Center** không. Nếu **có**, luật chống kéo khách ra ngoài của TikTok Shop áp dụng cho kênh, và việc để số điện thoại ở bio hay gửi Zalo trong chat Shop là vi phạm. Toàn bộ cách làm cho trường hợp này (3 hướng lựa chọn, phí, giấy tờ, giao hàng, chăm sóc khách) ở tab **Nếu có TikTok Shop**.
 
 ## 11 điều phải nhớ
 
